@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "991992373987",
+    "project_id": "plan-pro-ed581",
+    "storage_bucket": "plan-pro-ed581.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:991992373987:android:c321f6888aad81e941dbd6",
+        "android_client_info": {
+          "package_name": "com.deveonic.plan_pro"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "991992373987-9sfhu4m7lr63eimee09g7dsj3te68n4j.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAxzS38WMUicYdckmynYAFkg4X0oeBJ_uM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "991992373987-9sfhu4m7lr63eimee09g7dsj3te68n4j.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
